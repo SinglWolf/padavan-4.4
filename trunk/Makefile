@@ -281,7 +281,7 @@ image: romfs
 		fi; \
 		echo ""; \
 		echo "\033[1;33m📡  Default Firmware Login Info:\033[0m"; \
-		echo "  🌐 IP Address   : $(or $(LANIP),192.168.2.1)"; \
+		echo "  🌐 IP Address   : $(or $(LANIP),192.168.1.1)"; \
 		echo "  👤 Username     : $(or $(SIGNACCOUNT),admin)"; \
 		echo "  🔐 Password     : $(or $(SIGNPASSWORD),admin)"; \
 		echo ""; \
