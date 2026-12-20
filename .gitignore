@@ -1,7 +1,8 @@
 .vscode
+.ccache
 toolchain/crosstool-ng-*/
 toolchain/toolchain-*/
 toolchain/mipsel-linux-*/
-
+compile_commands*.json
 # MacOS
 .DS_Store

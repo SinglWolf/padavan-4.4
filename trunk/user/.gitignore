@@ -1,7 +1,11 @@
 board.mk
 802.1x/rt2860apd
+comgt-0.32/comgt
+coremark-*/
+dosfstools/dosfstools-4.2/
 dns2tcp/dns2tcp/dns2tcp
 dropbear/dropbearmulti
+e2fsprogs/e2fsprogs-1.45.3/
 ebtables/ebtables-2.0.10-4/static
 httpd/httpd
 infosvr/infosvr
@@ -9,14 +13,22 @@ lanauth/lanauth
 lldt/lld2d
 miniupnpd/miniupnpd
 mtd_write/mtd_write
+nano/nano-7.2/
 networkmap/networkmap
+ntfs-3g/ntfs-3g-2022.10.3/
 nvram/nvram
+openssh/openssh-9.7p1/
+p910nd/p910nd
 pppoe/pppoe-discovery
 pppoe-relay/pppoe-relay
 ralinkiappd/ralinkiappd
 rc/rc
 resolveip/resolveip
 shared/libshared.so
-
+samba36/samba-3.6.25/
+usb-modeswitch/usb_modeswitch
+vlmcsd/vlmcsd-svn1113/
+wireguard-tools/wireguard-tools-1.0.20210914/
+xupnpd/src/xupnpd
 # MacOS
 .DS_Store
