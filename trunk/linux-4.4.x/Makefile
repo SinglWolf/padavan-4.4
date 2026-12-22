@@ -261,7 +261,7 @@ CROSS_COMPILE ?= $(CONFIG_CROSS_COMPILE:"%"=%)
 # Verify toolchain existence for mipsel-linux-musl or mipsel-linux-uclibc
 CC_PATH := $(shell command -v $(CROSS_COMPILE)gcc 2>/dev/null)
 ifneq ($(CC_PATH),)
-  $(info $(shell printf "\033[1;32m===> ⚙️ Using cross-compiler: $(CC_PATH)\033[0m"))
+  $(info $(shell printf "\033[1;32m===> ⚙️  Using cross-compiler: $(CC_PATH)\033[0m"))
 endif
 
 # Architecture as present in compile.h
