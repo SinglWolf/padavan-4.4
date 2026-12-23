@@ -1,4 +1,4 @@
-# Padavan for PHICOMM K2P
+# Русская локализация Padavan 4.4.x
 
 基于 [TurBoTse/padavan](https://github.com/TurBoTse/padavan) 维护的 Padavan 4.4 内核固件仓库，
 面向 MT7621 平台的 PHICOMM K2P 系列路由器（K2P / K2P-USB / K2P-NANO），
